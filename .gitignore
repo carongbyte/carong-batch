@@ -1,0 +1,5 @@
+# .gitignore
+node_modules/
+.env
+vendor/  # Jika Anda menggunakan Composer untuk dependensi PHP
+dist/

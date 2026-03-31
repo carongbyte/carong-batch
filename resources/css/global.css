@@ -1,0 +1,30 @@
+/* global.css */
+@import "tailwindcss" prefix(cr);
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+	--font-poppins: "Poppins", sans-serif;
+	--font-roboto-condensed: "Roboto Condensed", sans-serif;
+	--color-grayish-blue-15: #1a2433;
+	--color-grayish-blue-20: #233043;
+	--color-grayish-blue-25: #2b3c54;
+	--color-grayish-blue-30: #344865;
+	--color-grayish-blue-35: #3d5476;
+	--color-grayish-blue-40: #455f87;
+	--color-grayish-blue-45: #4e6b97;
+	--color-grayish-blue-50: #5777a8;
+	--color-grayish-blue-55: #6885b1;
+	--color-grayish-blue-60: #7892ba;
+	--color-grayish-blue-65: #89a0c2;
+	--color-grayish-blue-70: #9aaecb;
+	--color-grayish-blue-75: #abbbd4;
+	--color-grayish-blue-80: #bcc9dc;
+	--color-grayish-blue-85: #cdd6e5;
+	--color-grayish-blue-90: #dde4ee;
+	--color-grayish-blue-95: #eef1f6;
+}
+
+body {
+	@apply cr:bg-grayish-blue-95 cr:dark:bg-grayish-blue-15 cr:text-black/85 cr:dark:text-white/90 cr:font-poppins;
+}
